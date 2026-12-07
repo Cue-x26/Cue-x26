@@ -16,7 +16,7 @@ A fast, offline-first customizable database app for Android. Create your own dat
 A local-first, AMOLED dark-mode productivity app for Android and Linux. It combines an Eisenhower priority matrix, calendar, Pomodoro/countdown/stopwatch timers and a habit tracker with streaks and a yearly heatmap. Your data stays on your device, with backup/restore and optional end-to-end encrypted sync between your own devices.
 
 `Kotlin Multiplatform` · `Compose Multiplatform` · `SQLDelight` · `Coroutines`
-[Download v1.0.0](https://github.com/Cue-x26/YieldZero/releases)
+[Download v1.0.1](https://github.com/Cue-x26/YieldZero/releases)
 
 ## Currently Exploring
 - AI-assisted development and multi-agent workflows
