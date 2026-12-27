@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 176" width="900" height="176" role="img" aria-label="Cue-x26 - Local-first systems and AI engineering">
+  
+  <rect x="0.5" y="0.5" width="899" height="175" rx="6" fill="#0D1117" stroke="#30363D" stroke-width="1" />
+
+  
+  <circle cx="48" cy="28" r="3" fill="#EF4444" />
+  <text x="60" y="32" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#8B949E" letter-spacing="1.8">CUE-X26</text>
+  <text x="856" y="32" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#6E7681" letter-spacing="1.4">INDEX // 2026</text>
+  <line x1="44" y1="46" x2="856" y2="46" stroke="#21262D" stroke-width="1" />
+
+  
+  <rect x="44" y="68" width="3" height="76" fill="#EF4444" />
+  <text x="62" y="106" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="44" font-weight="800" fill="#F0F6FC" letter-spacing="-1.2">Cue</text>
+  <text x="62" y="136" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="15" fill="#8B949E">Offline-first native software &amp; structured agent toolkits.</text>
+
+  
+  <line x1="596" y1="66" x2="596" y2="146" stroke="#21262D" stroke-width="1" />
+
+  
+  <text x="620" y="84" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#6E7681" letter-spacing="1">STACK</text>
+  <text x="856" y="84" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#E6EDF3">RUST · KOTLIN · PYTHON</text>
+
+  <text x="620" y="110" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#6E7681" letter-spacing="1">MODEL</text>
+  <text x="856" y="110" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#E6EDF3">LOCAL-FIRST / MINIMAL</text>
+
+  <text x="620" y="136" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#6E7681" letter-spacing="1">SPECS</text>
+  <text x="856" y="136" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#E6EDF3">AGENTSKILLS.IO · MCP</text>
+</svg>
