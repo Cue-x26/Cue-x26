@@ -1,24 +1,32 @@
-# Hi, I'm Cue 👋
+# Cue
 
-Commerce student and independent builder making offline-first apps for Android and desktop.
+Building **local-first software**, **native mobile and desktop tools**, and **structured AI workflows**.  
+Small surface area, minimal dependencies, data stays on-device.
 
-I turn ideas into practical software, and I'm especially interested in AI-assisted development and multi-agent workflows.
+---
 
 ## Featured Projects
 
-### [Vault Zero](https://github.com/Cue-x26/vault-zero)
-A fast, offline-first customizable database app for Android. Create your own databases, fields and records, import from CSV/Excel, export to Excel, and back up your data, all without needing a connection.
+| Project | Overview | Stack |
+| :--- | :--- | :--- |
+| [**ai-workbench**](https://github.com/Cue-x26/ai-workbench) | Vendor-neutral toolkit for terminal coding agents and web chat apps. Ships 609 `agentskills.io` skills, 14 flat MCP bundles, web starter packs, and a stdlib-only Python CLI (`mount.py`, `validate.py`). | Python (stdlib), MCP, `agentskills.io` |
+| [**vault-zero**](https://github.com/Cue-x26/vault-zero) | Local-first structured personal database pairing a compiled Rust core with a native mobile interface. | Rust, UniFFI, Jetpack Compose |
+| [**YieldZero**](https://github.com/Cue-x26/YieldZero) | Offline-first productivity suite built for cross-platform native speed and local SQLite persistence. | Kotlin, Compose Multiplatform, SQLDelight |
 
-`Flutter` · `Dart` · `SQLite` · `Riverpod` · `Material 3`
-[Download v1.0.0](https://github.com/Cue-x26/vault-zero/releases)
+---
 
-### [YieldZero](https://github.com/Cue-x26/YieldZero)
-A local-first, AMOLED dark-mode productivity app for Android and Linux. It combines an Eisenhower priority matrix, calendar, Pomodoro/countdown/stopwatch timers and a habit tracker with streaks and a yearly heatmap. Your data stays on your device, with backup/restore and optional end-to-end encrypted sync between your own devices.
+## Engineering Principles
 
-`Kotlin Multiplatform` · `Compose Multiplatform` · `SQLDelight` · `Coroutines`
-[Download v1.0.1](https://github.com/Cue-x26/YieldZero/releases)
+* **Local-first by default:** Data stays on-device. Offline reliability is the baseline, not an afterthought.
+* **Minimal dependencies:** Prefer standard libraries, native runtimes, and flat files over sprawling wrapper stacks.
+* **Verification before shipping:** Schema validation, static checks, and automated test suites gate every release.
+* **Portable formats:** Favor open specs (`agentskills.io`, SQLite, flat JSON) over vendor lock-in.
 
-## Currently Exploring
-- AI-assisted development and multi-agent workflows
-- Cross-platform development (Flutter, Kotlin Multiplatform)
-- Automation and knowledge management
+---
+
+## Core Stack
+
+* **Languages:** Rust, Kotlin, Python, TypeScript, POSIX Shell
+* **UI & Persistence:** Compose Multiplatform, Jetpack Compose, SQLDelight, SQLite, UniFFI
+* **AI Tooling:** `agentskills.io`, MCP, Claude Code, Codex CLI, Antigravity, Gemini CLI
+* **Systems:** Linux, Git, GitHub Actions
