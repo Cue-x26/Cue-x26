@@ -1,32 +1,59 @@
-# Cue
+<div align="center">
+  <img src="./banner.svg" alt="Cue-x26 Banner" width="100%" />
+  <br /><br />
+  <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Linux-111827?style=flat-square&logo=linux&logoColor=FCC624" alt="Linux" />
+  <img src="https://img.shields.io/badge/MCP-10B981?style=flat-square&logoColor=white" alt="MCP" />
+</div>
 
-Building **local-first software**, **native mobile and desktop tools**, and **structured AI workflows**.  
-Small surface area, minimal dependencies, data stays on-device.
+<br />
 
----
+### Shipped
 
-## Featured Projects
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3><a href="https://github.com/Cue-x26/ai-workbench">ai-workbench</a></h3>
+      <img src="https://img.shields.io/badge/agentskills.io-38BDF8?style=flat-square" alt="agentskills.io" />
+      <img src="https://img.shields.io/badge/Python_stdlib-3776AB?style=flat-square" alt="Python stdlib" />
+      <br /><br />
+      Vendor-neutral toolkit for terminal coding agents and web chat apps.
+      <br /><br />
+      <code>609 skills</code> · <code>14 MCPs</code> · <code>mount.py</code>
+    </td>
+    <td width="33%" valign="top">
+      <h3><a href="https://github.com/Cue-x26/vault-zero">vault-zero</a></h3>
+      <img src="https://img.shields.io/badge/Rust-CE422B?style=flat-square" alt="Rust" />
+      <img src="https://img.shields.io/badge/Compose-4285F4?style=flat-square" alt="Jetpack Compose" />
+      <br /><br />
+      Local-first structured personal database with a compiled native core.
+      <br /><br />
+      <code>Rust</code> · <code>UniFFI</code> · <code>Jetpack Compose</code>
+    </td>
+    <td width="33%" valign="top">
+      <h3><a href="https://github.com/Cue-x26/YieldZero">YieldZero</a></h3>
+      <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square" alt="Kotlin" />
+      <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square" alt="SQLite" />
+      <br /><br />
+      Offline-first productivity suite built for cross-platform native speed.
+      <br /><br />
+      <code>Compose MP</code> · <code>SQLDelight</code>
+    </td>
+  </tr>
+</table>
 
-| Project | Overview | Stack |
-| :--- | :--- | :--- |
-| [**ai-workbench**](https://github.com/Cue-x26/ai-workbench) | Vendor-neutral toolkit for terminal coding agents and web chat apps. Ships 609 `agentskills.io` skills, 14 flat MCP bundles, web starter packs, and a stdlib-only Python CLI (`mount.py`, `validate.py`). | Python (stdlib), MCP, `agentskills.io` |
-| [**vault-zero**](https://github.com/Cue-x26/vault-zero) | Local-first structured personal database pairing a compiled Rust core with a native mobile interface. | Rust, UniFFI, Jetpack Compose |
-| [**YieldZero**](https://github.com/Cue-x26/YieldZero) | Offline-first productivity suite built for cross-platform native speed and local SQLite persistence. | Kotlin, Compose Multiplatform, SQLDelight |
+### Spec
 
----
+```toml
+[architecture]
+local_first  = true
+dependencies = "minimal"
+verification = ["schema-lint", "static-audit", "automated-tests"]
+formats      = ["agentskills.io", "sqlite", "flat-json"]
 
-## Engineering Principles
-
-* **Local-first by default:** Data stays on-device. Offline reliability is the baseline, not an afterthought.
-* **Minimal dependencies:** Prefer standard libraries, native runtimes, and flat files over sprawling wrapper stacks.
-* **Verification before shipping:** Schema validation, static checks, and automated test suites gate every release.
-* **Portable formats:** Favor open specs (`agentskills.io`, SQLite, flat JSON) over vendor lock-in.
-
----
-
-## Core Stack
-
-* **Languages:** Rust, Kotlin, Python, TypeScript, POSIX Shell
-* **UI & Persistence:** Compose Multiplatform, Jetpack Compose, SQLDelight, SQLite, UniFFI
-* **AI Tooling:** `agentskills.io`, MCP, Claude Code, Codex CLI, Antigravity, Gemini CLI
-* **Systems:** Linux, Git, GitHub Actions
+[agents]
+cli = ["Claude Code", "Codex CLI", "Antigravity", "Gemini CLI"]
+web = ["Claude.ai", "ChatGPT", "Gemini Web"]
